@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surface Science Navigator · Find the right UHV instrument</title>
+<meta name="description" content="An independent, interactive guide to Scienta Omicron surface science instruments. Answer a few questions about your research and find the analyser, microscope, or growth system that fits.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23a75f2e' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23a75f2e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Surface Science Navigator, back to top">
+      <span class="brand-mark" aria-hidden="true"></span>
+      Surface Science Navigator
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#finder">Finder</a>
+      <a href="#catalog">Catalog</a>
+      <a href="#techniques">Techniques</a>
+      <a href="#applications">Applications</a>
+      <a href="#story">Story</a>
+      <a href="#credits">Credits</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch color theme">☾</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">An independent guide to Scienta Omicron instruments</p>
+        <h1>The right instrument starts with the <span class="accent">right question</span>.</h1>
+        <p class="hero-lede">
+          Band structures, buried interfaces, single atoms, or a film you still need to grow:
+          every research question points to a different machine. This navigator walks you from
+          your scientific question to the instrument built for it, with the physics reasoning
+          spelled out at every step.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#finder">Start the instrument finder</a>
+          <a class="btn btn-secondary" href="#catalog">Browse the full catalog</a>
+        </div>
+      </div>
+
+      <figure class="hero-diagram" aria-label="Schematic of photoemission spectroscopy: a photon ejects an electron from a sample, and a hemispherical analyser measures its kinetic energy and emission angle.">
+        <svg viewBox="0 0 560 400" role="img" aria-hidden="true">
+          <defs>
+            <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+              <path d="M 0 0 L 8 4 L 0 8 z" fill="var(--copper)"></path>
+            </marker>
+          </defs>
+
+          <!-- hemispheres -->
+          <path d="M 150 220 A 150 150 0 0 1 450 220" fill="none" stroke="var(--line-strong)" stroke-width="2.5"></path>
+          <path d="M 210 220 A 90 90 0 0 1 390 220" fill="none" stroke="var(--line-strong)" stroke-width="2.5"></path>
+          <line x1="150" y1="220" x2="172" y2="220" stroke="var(--line-strong)" stroke-width="2.5"></line>
+          <line x1="188" y1="220" x2="210" y2="220" stroke="var(--line-strong)" stroke-width="2.5"></line>
+          <line x1="390" y1="220" x2="412" y2="220" stroke="var(--line-strong)" stroke-width="2.5"></line>
+          <line x1="428" y1="220" x2="450" y2="220" stroke="var(--line-strong)" stroke-width="2.5"></line>
+          <text x="300" y="100" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="var(--ink-faint)" letter-spacing="1">HEMISPHERICAL ANALYSER</text>
+
+          <!-- mean path (dashed guide) -->
+          <path d="M 180 226 A 120 120 0 0 1 420 226" fill="none" stroke="var(--line)" stroke-width="1" stroke-dasharray="3 5"></path>
+
+          <!-- electrostatic lens -->
+          <path d="M 163 260 L 172 236 M 197 260 L 188 236" stroke="var(--line-strong)" stroke-width="2" fill="none"></path>
+          <path d="M 160 300 L 166 276 M 200 300 L 194 276" stroke="var(--line-strong)" stroke-width="2" fill="none"></path>
+          <text x="222" y="282" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--ink-faint)" letter-spacing="1">LENS</text>
+
+          <!-- sample -->
+          <rect x="120" y="330" width="80" height="9" fill="var(--copper)" opacity="0.75" rx="1"></rect>
+          <line x1="160" y1="339" x2="160" y2="368" stroke="var(--line-strong)" stroke-width="2"></line>
+          <line x1="132" y1="368" x2="188" y2="368" stroke="var(--line-strong)" stroke-width="2"></line>
+          <text x="222" y="340" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--ink-faint)" letter-spacing="1">SAMPLE</text>
+
+          <!-- photon -->
+          <line class="photon-pulse" x1="40" y1="252" x2="146" y2="324" stroke="var(--copper)" stroke-width="2" marker-end="url(#arrow)"></line>
+          <text x="34" y="240" font-family="IBM Plex Mono, monospace" font-size="12" fill="var(--copper)" font-style="italic">hν</text>
+
+          <!-- detector -->
+          <rect x="398" y="252" width="44" height="13" fill="none" stroke="var(--line-strong)" stroke-width="2" rx="2"></rect>
+          <line x1="406" y1="252" x2="406" y2="265" stroke="var(--line-strong)" stroke-width="1"></line>
+          <line x1="414" y1="252" x2="414" y2="265" stroke="var(--line-strong)" stroke-width="1"></line>
+          <line x1="422" y1="252" x2="422" y2="265" stroke="var(--line-strong)" stroke-width="1"></line>
+          <line x1="430" y1="252" x2="430" y2="265" stroke="var(--line-strong)" stroke-width="1"></line>
+          <text x="398" y="290" font-family="IBM Plex Mono, monospace" font-size="10" fill="var(--ink-faint)" letter-spacing="1">DETECTOR</text>
+
+          <!-- the travelling electron -->
+          <circle class="electron-dot" r="4.5" fill="var(--copper)"
+                  style="offset-path: path('M 150 326 C 162 292 170 262 180 226 A 120 120 0 0 1 420 226 L 420 250'); offset-rotate: 0deg;"></circle>
+        </svg>
+        <figcaption>Photoemission, schematically: a photon in, an electron out, and the analyser reads its energy and angle</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- ============ FINDER ============ -->
+  <section id="finder">
+    <div class="wrap">
+      <p class="eyebrow">Instrument finder</p>
+      <h2>Tell me about your experiment. I will point you to the machine.</h2>
+      <p class="muted">
+        Five questions at most. Each recommendation explains the physics behind the match,
+        lists sensible alternatives, and links to the official product page so you can go deeper.
+      </p>
+      <div id="finder-root" class="finder-shell reveal" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ CATALOG ============ -->
+  <section id="catalog">
+    <div class="wrap">
+      <p class="eyebrow">Product catalog</p>
+      <h2>The whole family, on one bench.</h2>
+      <p class="muted">
+        Every current instrument from the official product pages, condensed to a spec card.
+        Specifications are quoted as published; each card links to its source.
+      </p>
+      <div id="catalog-root"></div>
+    </div>
+  </section>
+
+  <!-- ============ TECHNIQUES ============ -->
+  <section id="techniques">
+    <div class="wrap">
+      <p class="eyebrow">Techniques, in plain language</p>
+      <h2>Six ways to interrogate a surface</h2>
+      <p class="muted">
+        Behind every product name sits one of a handful of measurement ideas.
+        Here they are without the acronym fog.
+      </p>
+
+      <div class="technique-grid">
+        <article class="technique-card reveal">
+          <div class="t-abbr">ARPES</div>
+          <div class="t-name">Angle Resolved Photoemission Spectroscopy</div>
+          <p>Ultraviolet light ejects valence electrons. Measuring their kinetic energy and emission angle reconstructs the band structure, the E(k) map that decides whether a material conducts, insulates, or superconducts.</p>
+          <p class="t-measures"><span>Sees:</span> band dispersions, Fermi surfaces · <span>Depth:</span> the top atomic layers</p>
+        </article>
+        <article class="technique-card reveal">
+          <div class="t-abbr">XPS</div>
+          <div class="t-name">X-ray Photoelectron Spectroscopy</div>
+          <p>Soft X-rays knock out core electrons whose binding energies fingerprint each element and its chemical state. The workhorse for answering what a surface is made of and how it is bonded.</p>
+          <p class="t-measures"><span>Sees:</span> composition, oxidation states · <span>Depth:</span> a few nanometres</p>
+        </article>
+        <article class="technique-card reveal">
+          <div class="t-abbr">HAXPES</div>
+          <div class="t-name">Hard X-ray Photoelectron Spectroscopy</div>
+          <p>Swap soft X-rays for hard ones, near 9.25 keV from a gallium jet source, and the photoelectrons escape from far deeper. Buried layers and interfaces become readable without sputtering a single atom away.</p>
+          <p class="t-measures"><span>Sees:</span> buried interfaces, real device stacks · <span>Depth:</span> tens of nanometres</p>
+        </article>
+        <article class="technique-card reveal">
+          <div class="t-abbr">APPES</div>
+          <div class="t-name">Ambient Pressure Photoelectron Spectroscopy</div>
+          <p>Classic photoemission needs ultra-high vacuum, but real chemistry happens in gas and liquid. Differentially pumped analysers keep the electrons flying while the sample sits at millibar or even bar-level pressure.</p>
+          <p class="t-measures"><span>Sees:</span> surfaces during reaction · <span>Depth:</span> a few nanometres, operando</p>
+        </article>
+        <article class="technique-card reveal">
+          <div class="t-abbr">SPM</div>
+          <div class="t-name">Scanning Probe Microscopy (STM and AFM)</div>
+          <p>An atomically sharp tip scans the surface, reading tunneling current or force. It images individual atoms and molecules, records their spectra, and can even pick them up and move them.</p>
+          <p class="t-measures"><span>Sees:</span> single atoms, orbitals, local spectra · <span>Depth:</span> the very top layer</p>
+        </article>
+        <article class="technique-card reveal">
+          <div class="t-abbr">MBE</div>
+          <div class="t-name">Molecular Beam Epitaxy</div>
+          <p>Ultra-pure elemental beams condense on a heated substrate, growing crystalline films one atomic layer at a time under ultra-high vacuum, monitored live by electron diffraction. The starting point when the material you need does not exist yet.</p>
+          <p class="t-measures"><span>Makes:</span> epitaxial films and heterostructures · <span>Control:</span> single atomic layers</p>
+        </article>
+      </div>
+
+      <!-- probing depth widget -->
+      <div class="depth-widget reveal" id="depth-widget">
+        <div class="depth-widget-head">
+          <div>
+            <h3 style="margin-bottom:4px;">How deep can photoemission see?</h3>
+            <p class="small muted" style="margin:0;">Drag the photon energy. Watch the information depth grow into the sample.</p>
+          </div>
+          <div class="depth-readout" id="depth-readout"></div>
+        </div>
+        <input type="range" class="depth-slider" id="depth-slider" min="0" max="1000" value="590"
+               aria-label="Photon energy selector">
+        <div class="depth-presets" id="depth-presets"></div>
+        <div class="depth-scene overflow-x">
+          <svg id="depth-svg" viewBox="0 0 720 300" role="img" aria-label="Cross-section of a layered sample showing how far photoelectrons escape at the selected photon energy"></svg>
+        </div>
+        <p class="depth-note">
+          Illustrative model: inelastic mean free path from a universal-curve fit, information depth taken as three times
+          that value at normal emission. Real values depend on the material, its density, and the measurement geometry
+          (for accurate numbers researchers use the TPP-2M formula). The layer stack shown is a generic capped device,
+          drawn to scale in nanometres.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ APPLICATIONS ============ -->
+  <section id="applications">
+    <div class="wrap">
+      <p class="eyebrow">Research applications</p>
+      <h2>What researchers actually ask about</h2>
+      <p class="muted">
+        Fourteen research themes from Scienta Omicron's own applications library, each linked to
+        the instruments the company recommends for it. If your field is here, start here.
+      </p>
+      <div id="applications-root" class="app-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section id="story">
+    <div class="wrap">
+      <p class="eyebrow">The story behind this project</p>
+      <h2>Why a physicist built a sales tool</h2>
+      <div class="story-cols">
+        <div>
+          <p>
+            I am a condensed matter physicist. Through a PhD in computational and experimental physics
+            and postdoctoral research on energy materials, I have spent years on the user side of
+            instruments like these: aligning samples at odd hours, discussing configurations with
+            engineers, and learning that the best instrument purchases begin with a precise scientific
+            question, not a brochure.
+          </p>
+          <p>
+            I built this navigator to explore what technical sales should feel like from the
+            researcher's side. A good scientific sales conversation is really a physics consultation:
+            you listen to the research goal, reason through mean free paths, temperatures, and
+            resolutions, and only then name an instrument. This tool tries to bottle that
+            conversation. Every recommendation shows its reasoning, because in science trust
+            comes from arguments you can check.
+          </p>
+          <p>
+            The instruments here belong to Scienta Omicron, a company whose lineage I find genuinely
+            moving: two Nobel Prize technologies, electron spectroscopy and scanning tunneling
+            microscopy, turned into machines that thousands of labs rely on. This project is my
+            independent tribute to that engineering culture, and a working sample of how I think
+            about connecting research needs to instrumentation.
+          </p>
+        </div>
+        <div>
+          <h3>A heritage in brief</h3>
+          <ul class="heritage-list">
+            <li>
+              <span class="year">1981</span>
+              <p><strong>Kai Siegbahn wins the Nobel Prize in Physics</strong> for developing electron spectroscopy for chemical analysis (ESCA, today's XPS). His work becomes the starting point of Scienta, founded in 1983.</p>
+            </li>
+            <li>
+              <span class="year">1986</span>
+              <p><strong>Gerd Binnig and Heinrich Rohrer win the Nobel Prize</strong> for the scanning tunneling microscope. Omicron brings the first commercial STM to market two years later.</p>
+            </li>
+            <li>
+              <span class="year">2015</span>
+              <p><strong>VG Scienta and Omicron NanoTechnology merge</strong> to form Scienta Omicron, uniting electron spectroscopy, scanning probe microscopy, and thin film deposition under one roof.</p>
+            </li>
+            <li>
+              <span class="year">Today</span>
+              <p><strong>Part of the Scienta Scientific group</strong>, with technology centres in Uppsala, Sweden and Taunusstein, Germany, and service hubs in Germany, the USA, China, and Japan.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CREDITS ============ -->
+  <section id="credits">
+    <div class="wrap">
+      <p class="eyebrow">Credits, sources, and terms</p>
+      <h2>Standing on documented ground</h2>
+      <p class="muted">
+        Everything factual on this page was drawn from public, linkable sources. Where I summarize,
+        the source is one click away. If you spot an error, please open an issue: corrections make
+        this better for everyone.
+      </p>
+      <div class="credits-box">
+        <h3>Data sources and acknowledgements</h3>
+        <ul>
+          <li>All product names, specifications, and application data: <a href="https://scientaomicron.com/en" target="_blank" rel="noopener">scientaomicron.com</a>, retrieved August 2026. Each product card links to its source page. Product names and trademarks belong to Scienta Omicron.</li>
+          <li>This catalog is a snapshot. A few names visible in the site's navigation in August 2026 (ToF MIM, Impetus MIM, ACCESS-HAXPES) had no reachable product pages yet and are deliberately not included; I list only what I could verify against a published page.</li>
+          <li>Company history: the official <a href="https://scientaomicron.com/en/about-us" target="_blank" rel="noopener">About us</a> page and Scienta Omicron's published materials.</li>
+          <li>Application themes: the official <a href="https://scientaomicron.com/en/Applications" target="_blank" rel="noopener">Applications</a> library.</li>
+          <li>The MetalJet X-ray source used in DeepCore-X is developed by <a href="https://www.excillum.com" target="_blank" rel="noopener">Excillum AB</a>; VLEED spin detectors originate from Focus GmbH. Credit where it is due.</li>
+          <li>The probing-depth model follows the universal-curve description of electron inelastic mean free paths (after Seah and Dench, 1979), simplified for illustration.</li>
+        </ul>
+        <h3>Independence</h3>
+        <ul>
+          <li>This is a personal, educational project by Jeel Swami. It is not affiliated with, endorsed by, or commissioned by Scienta Omicron. Nothing here is an official specification; always confirm details with the manufacturer before purchase decisions.</li>
+        </ul>
+        <h3>License</h3>
+        <ul>
+          <li>Free to use for study, teaching, and research. Commercial use is not permitted.</li>
+          <li>The referenced product data remains the property of Scienta Omicron and the respective owners. If you wish to reuse anything from this project elsewhere, please ask first via a GitHub issue.</li>
+          <li>App concept, design, and code: Jeel Swami. If you build on it for your studies, a credit is appreciated.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Surface Science Navigator · built with curiosity by Jeel Swami · 2026</span>
+    <span>Educational use only · <a href="https://scientaomicron.com/en" target="_blank" rel="noopener">Data: Scienta Omicron</a></span>
+  </div>
+</footer>
+
+<script src="data/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/theme.js"></script>
+</body>
+</html>
