@@ -11,6 +11,8 @@ Built by [Jeel Swami](https://github.com/JeelSwami), a condensed matter physicis
 - **Techniques in plain language.** ARPES, XPS, HAXPES, ambient pressure photoemission, SPM, and MBE explained without acronym fog.
 - **Probing depth widget.** An interactive universal-curve model: drag the photon energy from a helium lamp to a 9.25 keV gallium source and watch the information depth grow through a layered sample.
 - **Applications library.** The fourteen research themes from Scienta Omicron's own applications pages, mapped to the instruments they recommend.
+- **Questions researchers ask.** Six questions drawn from the themes in Scienta Omicron's public seminars and from the conversations every lab has before committing to an instrument, answered with sources.
+- **References.** A numbered reference list in the credits section, from the official product pages to Seah and Dench (1979) and the TPP-2M paper behind the depth widget.
 
 No frameworks, no build step, no tracking. One HTML file, one stylesheet, vanilla JavaScript.
 

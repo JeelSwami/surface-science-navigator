@@ -1,5 +1,5 @@
 /* ============================================================
-   Surface Science Navigator - product database
+   Surface Science Navigator: product database
    Every entry is condensed from the official Scienta Omicron
    product pages (retrieved August 2026). Specs are quoted as
    published; url points to the source page for each product.
@@ -23,7 +23,7 @@ window.SSN_DATA = {
 
     {
       id: "arpes-lab", name: "ARPES Lab", cat: "system",
-      kicker: "Band structure, turnkey",
+      kicker: "The complete band structure lab",
       desc: "A complete laboratory system for angle resolved photoemission: DFS30 analyser, monochromated VUV5k helium source, optional lasers, and cryogenic manipulators, wrapped in mu-metal shielding.",
       specs: [
         ["Energy resolution", "< 1.8 meV (< 1.0 meV opt.)"],
@@ -374,8 +374,8 @@ window.SSN_DATA = {
     },
     {
       id: "tribus", name: "TRIBUS SPM Head", cat: "component",
-      kicker: "The heart of three labs",
-      desc: "The ultra-compact, non-magnetic SPM head inside POLAR, STREAM, and ARCTIC: independent tip and sample exchange, true 3D coarse motion, up to ten sample contacts, and a millikelvin-ready Ultra variant.",
+      kicker: "One head, many labs",
+      desc: "The ultra-compact, non-magnetic SPM head used in the STREAM, INFINITY, and POLAR labs, with the millikelvin-ready Ultra variant in ARCTIC: independent tip and sample exchange, true 3D coarse motion, and up to ten sample contacts.",
       specs: [
         ["Variants", "TRIBUS (> 1.1 K) · Ultra (mK range)"],
         ["Field compatibility", "Ultra: > 2 T"],
@@ -385,13 +385,13 @@ window.SSN_DATA = {
       url: "https://scientaomicron.com/en/Instruments/SPMs/TRIBUS-SPM"
     },
     {
-      id: "matrix", name: "MATRIX 4 SPM Control", cat: "component",
+      id: "matrix", name: "MATRIX SPM Control", cat: "component",
       kicker: "The SPM controller",
-      desc: "The company's main SPM control electronics and software: dual feedback loops, a phase-locked loop for QPlus force microscopy, and modular upgrades from imaging to lithography and multi-probe work.",
+      desc: "The company's main SPM control electronics and software, currently the MATRIX 4 Control System: dual feedback loops, full 64-bit software, and modular upgrades from imaging and force microscopy to lithography and multi-probe work.",
       specs: [
         ["Feedback", "TWIN Regulator, dual loop"],
-        ["QPlus", "high-performance PLL"],
-        ["Software", "full 64-bit, modular"]
+        ["Software", "full 64-bit, modular"],
+        ["Modes", "STM · AFM · 4P-SPM · lithography"]
       ],
       tech: ["STM", "AFM", "Lithography", "4-probe SPM"],
       url: "https://scientaomicron.com/en/Instruments/SPMs/MATRIX-SPM-Controller"
@@ -495,11 +495,10 @@ window.SSN_DATA = {
     {
       id: "mip", name: "Materials Innovation Platform", cat: "platform",
       kicker: "Grow, transfer, measure. Never break vacuum.",
-      desc: "Customized interconnected UHV platforms that link growth modules (MBE, PVD, ALD and more) with analysis modules (ARPES, XPS, HAXPES, SPM, nanoprobe) through linear transfer lines or radial distribution chambers, so samples move between process steps without ever seeing air.",
+      desc: "Customized interconnected UHV platforms that link deposition modules with analysis instruments through linear transfer lines or radial distribution chambers, so samples move between process steps without ever leaving the clean UHV environment.",
       specs: [
         ["Backbones", "Linear Transfer Line · RDC"],
-        ["Growth modules", "MBE, PVD, ALD, sputtering"],
-        ["Analysis modules", "ARPES, XPS, HAXPES, SPM"],
+        ["Example config", "5 deposition modules + XPS, UPS, AES, ISS, SPM"],
         ["Portable option", "UHV Suitcase"],
         ["Control", "MISTRAL software"]
       ],
@@ -512,7 +511,7 @@ window.SSN_DATA = {
     {
       id: "photon-sources", name: "Photon Sources", cat: "component",
       kicker: "Light for photoemission",
-      desc: "Laboratory light sources for every photoemission flavour: the XM1000 monochromated X-ray source, the DSX400 twin-anode source, HIS 13 and HIS 14 HD helium VUV lamps, and the high-flux monochromated VUV5k.",
+      desc: "Laboratory light sources for every photoemission flavour: the XM1000 monochromated X-ray source, the dual-anode DSX400, the HIS 13 and HIS 14 HD vacuum ultraviolet sources, and the monochromated high-flux VUV5k.",
       specs: [
         ["X-ray", "XM1000 · DSX400"],
         ["VUV", "HIS 13 · HIS 14 HD · VUV5k"]
@@ -523,9 +522,9 @@ window.SSN_DATA = {
     {
       id: "charged-sources", name: "Electron & Ion Sources", cat: "component",
       kicker: "Charge control and cleaning",
-      desc: "Electron and ion optics that keep spectroscopy honest: flood guns for charge neutralisation on insulators, a monochromated electron source, and a gas cluster ion beam for gentle depth profiling of soft materials.",
+      desc: "Electron and ion optics that keep spectroscopy honest: the FDG 15 and FDG 150 ion sources for sputter cleaning and slow-ion charge neutralisation of insulators, the MCES150 monochromated electron source, and the GCIB 10S gas cluster ion beam for depth profiling of soft materials.",
       specs: [
-        ["Flood guns", "FDG 15 · FDG 150"],
+        ["Ion sources", "FDG 15 · FDG 150"],
         ["Electron source", "MCES150"],
         ["Cluster ion beam", "GCIB 10S"]
       ],

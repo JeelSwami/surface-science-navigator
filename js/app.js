@@ -1,5 +1,5 @@
 /* ============================================================
-   Surface Science Navigator - application logic
+   Surface Science Navigator: application logic
    Finder wizard, product catalog, applications, depth widget.
    Vanilla JS, no dependencies. Data lives in data/data.js.
    ============================================================ */
