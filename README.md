@@ -45,6 +45,18 @@ Found an error? Please [open an issue](../../issues). Corrections make this bett
 
 This is a personal, educational project. It is not affiliated with, endorsed by, or commissioned by Scienta Omicron. Nothing here is an official specification; always confirm details with the manufacturer before purchase decisions.
 
+## Legal position, in short
+
+This project was reviewed against German and EU law before publication, and it is built to stay on the safe side of all of it:
+
+- **Trademarks.** Company and product names appear as plain text, only to refer to the actual products, the way a review or textbook would (referential use under § 23 MarkenG and Art. 14 EUTMR, in the sense of the BMW and Gillette judgments of the European Court of Justice). No logos, no marks in the domain, and a prominent independence disclaimer.
+- **Copyright.** Technical specifications are facts, which are not protected; all descriptive text here is written in my own words (the standard set by the German Federal Court of Justice in the Perlentaucher decision). No product photos, brochures, or page designs are reproduced.
+- **Database rights.** The catalog quotes a small number of fields per product with a link out, far below any substantial extraction from the manufacturer's materials, and it will stay that way.
+- **Privacy.** No cookies, no analytics, no third-party requests of any kind; fonts are self-hosted (see fonts/LICENSE for the SIL Open Font License notices). The theme preference lives only in your browser. GitHub Pages logs visitor IPs for security under GitHub's own privacy statement.
+- **Responsiveness.** If you hold rights in anything referenced here and want it changed or removed, open an issue; I will act promptly.
+
+This section describes how the project is built, not legal advice for reusing it.
+
 ## License
 
 Free to use for study, teaching, and research. **Commercial use is not permitted.** The referenced product data remains the property of Scienta Omicron and the respective owners; if you want to reuse anything from this project elsewhere, please ask first via a GitHub issue. See [LICENSE](LICENSE) for the full terms.
