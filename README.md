@@ -1,8 +1,17 @@
 # Surface Science Navigator
 
+[![Live](https://img.shields.io/badge/Live-GitHub%20Pages-2a78d6)](https://jeelswami.github.io/surface-science-navigator/)
+![Stack](https://img.shields.io/badge/Stack-HTML%20%2B%20CSS%20%2B%20vanilla%20JS-1baf7a)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+[![License](https://img.shields.io/badge/License-Educational%20use-52514e)](LICENSE)
+
+**Deployed at: [jeelswami.github.io/surface-science-navigator](https://jeelswami.github.io/surface-science-navigator/)**
+
 An independent, interactive guide to the Scienta Omicron surface science instrument family. Answer a few questions about your research and the finder points you to the analyser, microscope, or growth system that fits, with the physics reasoning spelled out at every step.
 
 Built by [Jeel Swami](https://github.com/JeelSwami), a condensed matter physicist who has spent years on the user side of instruments like these and wanted to show what technical sales should feel like from the researcher's chair.
+
+![The navigator's home page: find the right instrument for you, with a schematic of photoemission and the entry to the instrument finder](assets/screenshot-home.png)
 
 ## What is inside
 
