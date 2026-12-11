@@ -9,21 +9,21 @@
 
 An independent, interactive guide to the Scienta Omicron surface science instrument family. Answer a few questions about your research and the finder points you to the analyser, microscope, or growth system that fits, with the physics reasoning spelled out at every step.
 
-Built by [Jeel Swami](https://github.com/JeelSwami), a condensed matter physicist who has spent years on the user side of instruments like these and wanted to show what technical sales should feel like from the researcher's chair.
+Built by [Jeel Swami](https://github.com/JeelSwami), a condensed matter physicist and long-time user of such instruments, as an example of technical sales written from the researcher's side.
 
 ![The navigator's home page: find the right instrument for you, with a schematic of photoemission and the entry to the instrument finder](assets/screenshot-home.png)
 
 ## What is inside
 
-- **Instrument finder.** A guided wizard: you describe the scientific question (band structure, buried interfaces, atomic imaging, operando chemistry, materials growth), it recommends an instrument. Every recommendation explains the physics behind the match, offers alternatives, and suggests smart questions to bring to the vendor conversation. A free-text quick-match box routes you by material or topic (perovskite solar cells, twisted graphene, ammonia catalysis, and friends).
-- **Product catalog.** Forty current products condensed to spec cards, from the DFS30 analyser to the ARCTIC SPM Lab to effusion cells, each linked to its official source page.
-- **Techniques in plain language.** ARPES, XPS, HAXPES, ambient pressure photoemission, SPM, and MBE explained without acronym fog.
-- **Probing depth widget.** An interactive universal-curve model: drag the photon energy from a helium lamp to a 9.25 keV gallium source and watch the information depth grow through a layered sample.
-- **Applications library.** The fourteen research themes from Scienta Omicron's own applications pages, mapped to the instruments they recommend.
-- **Questions researchers ask.** Six questions drawn from the themes in Scienta Omicron's public seminars and from the conversations every lab has before committing to an instrument, answered with sources.
-- **References.** A numbered reference list in the credits section, from the official product pages to Seah and Dench (1979) and the TPP-2M paper behind the depth widget.
+- Instrument finder. A guided wizard: you describe the scientific question (band structure, composition and bonding, buried interfaces, atomic imaging, operando chemistry, materials growth), it recommends an instrument. Each recommendation explains the physics behind the match and lists alternatives, with questions to ask the vendor. A free-text box routes by material or topic (for example perovskite solar cells, twisted graphene, ammonia catalysis).
+- Product catalog. Forty current products as spec cards, including analysers, SPM systems and effusion cells, each linked to its official source page.
+- Techniques in plain language. ARPES, XPS, HAXPES, ambient pressure photoemission, SPM, and MBE explained without acronym fog.
+- Probing depth widget. An interactive universal-curve model: set the photon energy between 15 eV and 10 keV, with presets from He I to Ga Kα (9.25 keV), and see the information depth in a layered sample.
+- Applications library. The fourteen research themes from Scienta Omicron's own applications pages, mapped to the instruments they recommend.
+- Questions researchers ask. Six questions drawn from the themes in Scienta Omicron's public seminars and from the conversations every lab has before committing to an instrument, answered with sources.
+- References. A numbered reference list in the credits section, including the official product pages, Seah and Dench (1979) and the TPP-2M paper.
 
-No frameworks, no build step, no tracking. One HTML file, one stylesheet, vanilla JavaScript.
+The site is one HTML file with one stylesheet and plain JavaScript, without frameworks. It has no build step and no tracking.
 
 ## Run it locally
 
@@ -35,14 +35,13 @@ Then open http://localhost:4173. Or simply open `index.html` in a browser.
 
 ## Accuracy and honesty
 
-Every product name, specification, and application mapping was checked against the official pages on scientaomicron.com in August 2026, and the whole database went through a second independent verification pass afterwards. Specs are quoted as published; nothing is invented. Where the site was ambiguous, the entry says less rather than more.
+Every product name, specification, and application mapping was checked against the official pages on scientaomicron.com in August 2026, and the whole database went through a second independent verification pass afterwards. Specs are quoted as published. Where the site was ambiguous, the entry omits the value.
 
 This catalog is a snapshot. A few names visible in the site's navigation in August 2026 (ToF MIM, Impetus MIM, ACCESS-HAXPES) had no reachable product pages yet and are deliberately excluded until they can be verified.
 
-The probing-depth widget uses a simplified universal-curve fit for the electron inelastic mean free path (after Seah and Dench, 1979) with information depth taken as three times that value. It is illustrative; for quantitative work researchers use the TPP-2M formula with material parameters.
+The probing-depth widget uses an illustrative universal-curve expression for the electron inelastic mean free path, λ = 143/E² + 0.0042·E^0.88 nm (E in eV), in the style of Seah and Dench (1979), and takes the information depth as three times λ. For quantitative work researchers use the TPP-2M formula with material parameters.
 
-Found an error? Please [open an issue](../../issues). Corrections make this better for everyone.
-
+Found an error? Please [open an issue](../../issues).
 ## Credits and acknowledgements
 
 - All product data, names, and trademarks belong to **Scienta Omicron** ([scientaomicron.com](https://scientaomicron.com/en)). This project quotes and links their published pages as its source of truth, with gratitude for the engineering it documents.
@@ -58,11 +57,11 @@ This is a personal, educational project. It is not affiliated with, endorsed by,
 
 This project was reviewed against German and EU law before publication, and it is built to stay on the safe side of all of it:
 
-- **Trademarks.** Company and product names appear as plain text, only to refer to the actual products, the way a review or textbook would (referential use under § 23 MarkenG and Art. 14 EUTMR, in the sense of the BMW and Gillette judgments of the European Court of Justice). No logos, no marks in the domain, and a prominent independence disclaimer.
-- **Copyright.** Technical specifications are facts, which are not protected; all descriptive text here is written in my own words (the standard set by the German Federal Court of Justice in the Perlentaucher decision). No product photos, brochures, or page designs are reproduced.
-- **Database rights.** The catalog quotes a small number of fields per product with a link out, far below any substantial extraction from the manufacturer's materials, and it will stay that way.
-- **Privacy.** No cookies, no analytics, no third-party requests of any kind; fonts are self-hosted (see fonts/LICENSE for the SIL Open Font License notices). The theme preference lives only in your browser. GitHub Pages logs visitor IPs for security under GitHub's own privacy statement.
-- **Responsiveness.** If you hold rights in anything referenced here and want it changed or removed, open an issue; I will act promptly.
+- Trademarks. Company and product names appear as plain text, only to refer to the actual products, the way a review or textbook would (referential use under § 23 MarkenG and Art. 14 EUTMR, in the sense of the BMW and Gillette judgments of the European Court of Justice). The project uses no logos and no marks in the domain, and it carries an independence disclaimer.
+- Copyright. Technical specifications are facts, which are not protected; all descriptive text here is written in my own words (the standard set by the German Federal Court of Justice in the Perlentaucher decision). No product photos, brochures, or page designs are reproduced.
+- Database rights. The catalog quotes a small number of fields per product with a link out, far below any substantial extraction from the manufacturer's materials, and it will stay that way.
+- Privacy. The site sets no cookies and makes no analytics or third-party requests; fonts are self-hosted (see fonts/LICENSE for the SIL Open Font License notices). The theme preference lives only in your browser. GitHub Pages logs visitor IPs for security under GitHub's own privacy statement.
+- Responsiveness. If you hold rights in anything referenced here and want it changed or removed, open an issue; I will act promptly.
 
 This section describes how the project is built, not legal advice for reusing it.
 
